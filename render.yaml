@@ -1,0 +1,31 @@
+services:
+  - type: web
+    name: ai-homechef-india
+    runtime: python
+    plan: starter
+    buildCommand: "pip install -r requirements.txt && cd voice_video/frontend && npm install && npm run build"
+    startCommand: "uvicorn voice_video.backend.main:app --host 0.0.0.0 --port $PORT"
+    healthCheckPath: /health
+    disk:
+      name: homechef-data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: OPENAI_BASE_URL
+        value: ""
+      - key: HOMECOOK_LLM_MODEL
+        value: gpt-4o-mini
+      - key: HINDSIGHT_API_KEY
+        sync: false
+      - key: HINDSIGHT_BASE_URL
+        value: https://api.hindsight.ai
+      - key: HINDSIGHT_BANK_ID
+        value: ai home chef india
+      - key: HINDSIGHT_TIMEOUT_SECONDS
+        value: "30"
+      - key: OPENAI_TIMEOUT_SECONDS
+        value: "45"
+      - key: HOMECOOK_DB_PATH
+        value: /var/data/homechef.db

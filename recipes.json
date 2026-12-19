@@ -1,0 +1,712 @@
+[
+  {
+    "id": 1,
+    "name": "Hyderabadi Vegetable Biryani",
+    "region": "Telangana",
+    "meal": "Dinner",
+    "diet": "Vegetarian",
+    "minutes": 55,
+    "serves": 4,
+    "ingredients": [
+      "basmati rice",
+      "potato",
+      "carrot",
+      "beans",
+      "onion",
+      "tomato",
+      "yogurt",
+      "mint",
+      "coriander",
+      "biryani masala"
+    ],
+    "steps": [
+      "Soak rice for 20 minutes.",
+      "Fry onions until golden; reserve some for garnish.",
+      "Cook vegetables with yogurt, herbs and biryani masala.",
+      "Layer partially cooked rice over vegetables.",
+      "Cover and cook on low heat until rice is tender."
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Hyderabadi Chicken Biryani",
+    "region": "Telangana",
+    "meal": "Dinner",
+    "diet": "Non-Vegetarian",
+    "minutes": 70,
+    "serves": 4,
+    "ingredients": [
+      "basmati rice",
+      "chicken",
+      "onion",
+      "yogurt",
+      "mint",
+      "coriander",
+      "ginger garlic paste",
+      "biryani masala"
+    ],
+    "steps": [
+      "Marinate chicken with yogurt, spices and herbs.",
+      "Parboil basmati rice until partly cooked.",
+      "Cook marinated chicken until nearly tender.",
+      "Layer rice over chicken and add fried onions.",
+      "Seal and steam on low heat until fully cooked."
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Pesarattu",
+    "region": "Andhra Pradesh",
+    "meal": "Breakfast",
+    "diet": "Vegan",
+    "minutes": 25,
+    "serves": 3,
+    "ingredients": [
+      "whole green gram",
+      "green chilli",
+      "ginger",
+      "cumin",
+      "onion",
+      "oil"
+    ],
+    "steps": [
+      "Soak green gram for 4\u20136 hours.",
+      "Blend with ginger, chilli, cumin and water into a pourable batter.",
+      "Spread batter on a hot greased pan.",
+      "Sprinkle chopped onion and cook both sides until crisp."
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Gongura Pappu",
+    "region": "Telangana",
+    "meal": "Lunch",
+    "diet": "Vegetarian",
+    "minutes": 35,
+    "serves": 4,
+    "ingredients": [
+      "gongura",
+      "toor dal",
+      "onion",
+      "green chilli",
+      "turmeric",
+      "garlic",
+      "oil"
+    ],
+    "steps": [
+      "Pressure-cook toor dal with turmeric until soft.",
+      "Cook gongura leaves with onion and chilli until wilted.",
+      "Mash dal and combine with cooked gongura.",
+      "Temper garlic and spices; mix into the dal."
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Sarva Pindi",
+    "region": "Telangana",
+    "meal": "Breakfast",
+    "diet": "Vegetarian",
+    "minutes": 35,
+    "serves": 3,
+    "ingredients": [
+      "rice flour",
+      "peanuts",
+      "sesame seeds",
+      "onion",
+      "green chilli",
+      "cumin",
+      "curry leaves"
+    ],
+    "steps": [
+      "Mix rice flour with chopped onion, peanuts, sesame and spices.",
+      "Add water gradually to form a soft dough.",
+      "Pat into a thin layer in an oiled pan.",
+      "Make small holes, cover and cook until crisp on both sides."
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Tomato Pappu",
+    "region": "Andhra Pradesh",
+    "meal": "Lunch",
+    "diet": "Vegetarian",
+    "minutes": 30,
+    "serves": 4,
+    "ingredients": [
+      "toor dal",
+      "tomato",
+      "onion",
+      "green chilli",
+      "turmeric",
+      "garlic",
+      "curry leaves"
+    ],
+    "steps": [
+      "Pressure-cook dal with tomato, onion, chilli and turmeric.",
+      "Mash until creamy.",
+      "Temper mustard, cumin, garlic and curry leaves.",
+      "Pour tempering over dal and simmer briefly."
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Idli",
+    "region": "Tamil Nadu",
+    "meal": "Breakfast",
+    "diet": "Vegan",
+    "minutes": 20,
+    "serves": 4,
+    "ingredients": [
+      "idli batter",
+      "water",
+      "oil"
+    ],
+    "steps": [
+      "Stir fermented idli batter gently.",
+      "Grease idli plates and pour batter into moulds.",
+      "Steam for 10\u201312 minutes.",
+      "Rest briefly and remove with a wet spoon."
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Masala Dosa",
+    "region": "Karnataka",
+    "meal": "Breakfast",
+    "diet": "Vegetarian",
+    "minutes": 35,
+    "serves": 3,
+    "ingredients": [
+      "dosa batter",
+      "potato",
+      "onion",
+      "mustard seeds",
+      "curry leaves",
+      "turmeric",
+      "oil"
+    ],
+    "steps": [
+      "Boil and mash potatoes.",
+      "Prepare potato masala with onion, mustard, curry leaves and turmeric.",
+      "Spread dosa batter thinly on a hot pan.",
+      "Cook until crisp; add potato masala and fold."
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Pongal",
+    "region": "Tamil Nadu",
+    "meal": "Breakfast",
+    "diet": "Vegetarian",
+    "minutes": 30,
+    "serves": 3,
+    "ingredients": [
+      "rice",
+      "moong dal",
+      "black pepper",
+      "cumin",
+      "ginger",
+      "cashew",
+      "ghee"
+    ],
+    "steps": [
+      "Dry-roast moong dal lightly.",
+      "Cook rice and dal together until soft.",
+      "Mash to a creamy consistency.",
+      "Fry pepper, cumin, ginger and cashews in ghee; mix in."
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Poha",
+    "region": "Maharashtra",
+    "meal": "Breakfast",
+    "diet": "Vegan",
+    "minutes": 20,
+    "serves": 2,
+    "ingredients": [
+      "poha",
+      "onion",
+      "potato",
+      "peanuts",
+      "mustard seeds",
+      "turmeric",
+      "lemon",
+      "curry leaves"
+    ],
+    "steps": [
+      "Rinse poha briefly and drain.",
+      "Temper mustard, curry leaves and peanuts.",
+      "Add onion and potato; cook until tender.",
+      "Add poha, turmeric and salt; toss and finish with lemon."
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Pav Bhaji",
+    "region": "Maharashtra",
+    "meal": "Dinner",
+    "diet": "Vegetarian",
+    "minutes": 40,
+    "serves": 4,
+    "ingredients": [
+      "potato",
+      "cauliflower",
+      "peas",
+      "tomato",
+      "onion",
+      "capsicum",
+      "pav bhaji masala",
+      "butter"
+    ],
+    "steps": [
+      "Boil potato, cauliflower and peas until soft.",
+      "Cook onion, tomato and capsicum with pav bhaji masala.",
+      "Mash vegetables into the masala and simmer.",
+      "Finish with butter; serve with toasted pav."
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Dal Tadka",
+    "region": "Punjab",
+    "meal": "Lunch",
+    "diet": "Vegetarian",
+    "minutes": 35,
+    "serves": 4,
+    "ingredients": [
+      "toor dal",
+      "moong dal",
+      "onion",
+      "tomato",
+      "garlic",
+      "cumin",
+      "ghee"
+    ],
+    "steps": [
+      "Rinse dals and pressure-cook until soft.",
+      "Prepare onion-tomato masala with spices.",
+      "Combine dal and masala; adjust consistency.",
+      "Temper garlic and cumin in ghee and pour over dal."
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Paneer Butter Masala",
+    "region": "Punjab",
+    "meal": "Dinner",
+    "diet": "Vegetarian",
+    "minutes": 35,
+    "serves": 3,
+    "ingredients": [
+      "paneer",
+      "tomato",
+      "onion",
+      "cashew",
+      "ginger garlic paste",
+      "cream",
+      "garam masala"
+    ],
+    "steps": [
+      "Saut\u00e9 onion, tomato and cashews until soft.",
+      "Cool and blend into a smooth gravy.",
+      "Simmer gravy with spices and a little water.",
+      "Add paneer and cream; simmer gently without breaking paneer."
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Chole",
+    "region": "Punjab",
+    "meal": "Lunch",
+    "diet": "Vegan",
+    "minutes": 50,
+    "serves": 4,
+    "ingredients": [
+      "chickpeas",
+      "onion",
+      "tomato",
+      "ginger",
+      "garlic",
+      "chole masala",
+      "tea bag"
+    ],
+    "steps": [
+      "Soak chickpeas overnight and pressure-cook until tender.",
+      "Cook onion, ginger and garlic until golden.",
+      "Add tomato and chole masala; cook into a thick masala.",
+      "Add chickpeas and simmer until flavours combine."
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Rajasthani Dal Baati",
+    "region": "Rajasthan",
+    "meal": "Lunch",
+    "diet": "Vegetarian",
+    "minutes": 65,
+    "serves": 4,
+    "ingredients": [
+      "wheat flour",
+      "toor dal",
+      "moong dal",
+      "ghee",
+      "cumin",
+      "garlic"
+    ],
+    "steps": [
+      "Prepare a firm wheat-flour dough and shape baati balls.",
+      "Bake or roast baati until cooked through.",
+      "Cook mixed dals until soft and season with spices.",
+      "Crush baati lightly and serve with dal and ghee."
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Dhokla",
+    "region": "Gujarat",
+    "meal": "Breakfast",
+    "diet": "Vegetarian",
+    "minutes": 30,
+    "serves": 4,
+    "ingredients": [
+      "besan",
+      "yogurt",
+      "ginger",
+      "green chilli",
+      "eno",
+      "mustard seeds",
+      "curry leaves"
+    ],
+    "steps": [
+      "Whisk besan, yogurt, ginger and water into a smooth batter.",
+      "Fold in fruit salt just before steaming.",
+      "Steam until a toothpick comes out clean.",
+      "Temper mustard and curry leaves; pour over cut dhokla."
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Undhiyu",
+    "region": "Gujarat",
+    "meal": "Dinner",
+    "diet": "Vegan",
+    "minutes": 60,
+    "serves": 4,
+    "ingredients": [
+      "surti papdi",
+      "potato",
+      "sweet potato",
+      "brinjal",
+      "peas",
+      "coriander",
+      "coconut"
+    ],
+    "steps": [
+      "Prepare vegetables and a coriander-coconut spice mixture.",
+      "Stuff suitable vegetables with the mixture.",
+      "Layer vegetables in a heavy pot with remaining masala.",
+      "Cover and cook slowly until vegetables are tender."
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Litti Chokha",
+    "region": "Bihar",
+    "meal": "Lunch",
+    "diet": "Vegetarian",
+    "minutes": 55,
+    "serves": 4,
+    "ingredients": [
+      "wheat flour",
+      "sattu",
+      "mustard oil",
+      "garlic",
+      "brinjal",
+      "tomato",
+      "potato"
+    ],
+    "steps": [
+      "Make a firm dough and prepare sattu filling with spices.",
+      "Stuff dough balls and seal carefully.",
+      "Roast litti until evenly cooked.",
+      "Roast brinjal and tomato; mash with potato, garlic and mustard oil."
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Misal Pav",
+    "region": "Maharashtra",
+    "meal": "Breakfast",
+    "diet": "Vegan",
+    "minutes": 45,
+    "serves": 4,
+    "ingredients": [
+      "moth beans",
+      "onion",
+      "tomato",
+      "misal masala",
+      "curry leaves",
+      "pav"
+    ],
+    "steps": [
+      "Soak and sprout moth beans; cook until tender.",
+      "Prepare spicy onion-tomato masala.",
+      "Add sprouts and simmer to make the usal.",
+      "Serve topped with farsan, onion and lemon alongside pav."
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Fish Curry",
+    "region": "Kerala",
+    "meal": "Dinner",
+    "diet": "Pescatarian",
+    "minutes": 35,
+    "serves": 4,
+    "ingredients": [
+      "fish",
+      "coconut milk",
+      "shallot",
+      "tomato",
+      "tamarind",
+      "turmeric",
+      "chilli powder"
+    ],
+    "steps": [
+      "Clean fish and cut into portions.",
+      "Simmer shallot, tomato, tamarind and spices.",
+      "Add coconut milk and bring to a gentle simmer.",
+      "Add fish and cook gently until opaque and flaky."
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Appam",
+    "region": "Kerala",
+    "meal": "Breakfast",
+    "diet": "Vegan",
+    "minutes": 20,
+    "serves": 4,
+    "ingredients": [
+      "appam batter",
+      "coconut milk",
+      "sugar",
+      "salt"
+    ],
+    "steps": [
+      "Stir fermented appam batter and adjust thickness.",
+      "Heat an appam pan and lightly grease it.",
+      "Pour batter, swirl to form a thin edge and thicker centre.",
+      "Cover and cook until the centre sets and edges turn lacy."
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Aloo Paratha",
+    "region": "Punjab",
+    "meal": "Breakfast",
+    "diet": "Vegetarian",
+    "minutes": 35,
+    "serves": 3,
+    "ingredients": [
+      "wheat flour",
+      "potato",
+      "green chilli",
+      "coriander",
+      "cumin",
+      "ghee"
+    ],
+    "steps": [
+      "Knead wheat flour into a soft dough and rest.",
+      "Mash boiled potato with chilli, coriander and cumin.",
+      "Fill dough portions, seal and roll gently.",
+      "Cook on a hot tawa with ghee until golden spots appear."
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Vegetable Pulao",
+    "region": "North India",
+    "meal": "Lunch",
+    "diet": "Vegetarian",
+    "minutes": 30,
+    "serves": 3,
+    "ingredients": [
+      "basmati rice",
+      "carrot",
+      "peas",
+      "beans",
+      "onion",
+      "whole spices"
+    ],
+    "steps": [
+      "Rinse and soak rice briefly.",
+      "Saut\u00e9 whole spices and onion.",
+      "Add vegetables and rice; stir gently.",
+      "Add measured water, cover and cook until fluffy."
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Kadhi Pakora",
+    "region": "North India",
+    "meal": "Lunch",
+    "diet": "Vegetarian",
+    "minutes": 45,
+    "serves": 4,
+    "ingredients": [
+      "yogurt",
+      "besan",
+      "onion",
+      "fenugreek seeds",
+      "turmeric",
+      "chilli powder"
+    ],
+    "steps": [
+      "Whisk yogurt, besan, turmeric and water until smooth.",
+      "Simmer while stirring until the kadhi thickens.",
+      "Prepare onion pakoras separately.",
+      "Add pakoras shortly before serving and temper with spices."
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Rasam",
+    "region": "Tamil Nadu",
+    "meal": "Lunch",
+    "diet": "Vegan",
+    "minutes": 25,
+    "serves": 4,
+    "ingredients": [
+      "tomato",
+      "tamarind",
+      "rasam powder",
+      "cumin",
+      "black pepper",
+      "curry leaves",
+      "garlic"
+    ],
+    "steps": [
+      "Extract tamarind water and crush tomato.",
+      "Simmer with rasam powder and salt.",
+      "Add crushed pepper, cumin and garlic.",
+      "Temper mustard and curry leaves; add and switch off before a hard boil."
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Mango Lassi",
+    "region": "Punjab",
+    "meal": "Drinks",
+    "diet": "Vegetarian",
+    "minutes": 10,
+    "serves": 2,
+    "ingredients": [
+      "mango",
+      "yogurt",
+      "milk",
+      "cardamom"
+    ],
+    "steps": [
+      "Peel and chop ripe mango.",
+      "Blend mango, yogurt, milk and cardamom until smooth.",
+      "Chill briefly and serve."
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Payasam",
+    "region": "Kerala",
+    "meal": "Dessert",
+    "diet": "Vegetarian",
+    "minutes": 35,
+    "serves": 4,
+    "ingredients": [
+      "milk",
+      "vermicelli",
+      "sugar",
+      "cardamom",
+      "cashew",
+      "raisins",
+      "ghee"
+    ],
+    "steps": [
+      "Roast vermicelli in a little ghee.",
+      "Bring milk to a gentle simmer.",
+      "Add vermicelli and cook until soft.",
+      "Sweeten and finish with cardamom, cashews and raisins."
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Gulab Jamun",
+    "region": "North India",
+    "meal": "Dessert",
+    "diet": "Vegetarian",
+    "minutes": 45,
+    "serves": 6,
+    "ingredients": [
+      "milk powder",
+      "flour",
+      "milk",
+      "sugar",
+      "cardamom",
+      "ghee"
+    ],
+    "steps": [
+      "Prepare a smooth soft dough with milk powder, flour and milk.",
+      "Shape small crack-free balls.",
+      "Fry on low heat until evenly golden.",
+      "Simmer in warm cardamom sugar syrup until soaked."
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Vegetable Upma",
+    "region": "South India",
+    "meal": "Breakfast",
+    "diet": "Vegetarian",
+    "minutes": 25,
+    "serves": 3,
+    "ingredients": [
+      "rava",
+      "onion",
+      "carrot",
+      "peas",
+      "mustard seeds",
+      "curry leaves",
+      "cashew"
+    ],
+    "steps": [
+      "Dry-roast rava and set aside.",
+      "Temper mustard, curry leaves and cashews.",
+      "Cook onion and vegetables until tender.",
+      "Add hot water, then stir in rava gradually until fluffy."
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Chicken Chettinad",
+    "region": "Tamil Nadu",
+    "meal": "Dinner",
+    "diet": "Non-Vegetarian",
+    "minutes": 50,
+    "serves": 4,
+    "ingredients": [
+      "chicken",
+      "onion",
+      "tomato",
+      "fennel",
+      "black pepper",
+      "coconut",
+      "curry leaves"
+    ],
+    "steps": [
+      "Toast spices and coconut; grind to a paste.",
+      "Saut\u00e9 onion and curry leaves.",
+      "Add chicken and cook until sealed.",
+      "Add tomato and spice paste; simmer until chicken is thoroughly cooked."
+    ]
+  }
+]
